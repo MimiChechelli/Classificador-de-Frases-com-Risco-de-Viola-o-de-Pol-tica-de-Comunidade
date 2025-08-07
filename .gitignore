@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Data
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+.DS_Store
